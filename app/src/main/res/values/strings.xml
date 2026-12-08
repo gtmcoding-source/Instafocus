@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">InstaFocus</string>
+    <string name="accessibility_description">Detects Instagram sections so InstaFocus can block distracting feeds and Reels while allowing Direct Messages and Profile.</string>
+</resources>
